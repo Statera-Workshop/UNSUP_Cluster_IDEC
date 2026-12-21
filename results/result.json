@@ -1,0 +1,17 @@
+{
+ "name": "ua_idec",
+ "group": "UNSUP_A",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, NMI above random assignment + 0.05",
+ "metric": "NMI",
+ "value": 0.6045,
+ "chance": 0.0269,
+ "first10_loss": 0.21034,
+ "last10_loss": 0.1128,
+ "gpu_h": 0.005,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 08:32",
+ "notes": "ACC 0.489, 36 clusters used, test 6699 crops, pretrain 3000 + 3000 steps; seed 777"
+}
